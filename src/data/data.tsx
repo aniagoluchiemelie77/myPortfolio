@@ -94,7 +94,7 @@ export const heroData: Hero = {
  */
 export const aboutData: About = {
   profileImageSrc: profilepic,
-  description: `I'm a full‑stack developer with 4+ years of experience, skilled in JavaScript, HTML, CSS, React, React Native, Next.js, Node.js, and Express.js. I focus on building scalable, user‑centric web and mobile applications with emphasis on improving user experience and web responsiveness.`,
+  description: `I'm a full‑stack developer with 4+ years of experience, skilled in TypeScript, JavaScript, PHP, C, Python, HTML, CSS, React, React Native, Next.js, Node.js, and Express.js. I focus on building scalable, user‑centric web and mobile applications with emphasis on improving user experience and web responsiveness.`,
   aboutItems: [
     {label: 'Location', text: 'Warri Delta State, Nigeria', Icon: MapIcon},
     {label: 'Age', text: '23', Icon: CalendarIcon},
@@ -131,11 +131,11 @@ export const skills: SkillGroup[] = [
       },
       {
         name: 'Typescript',
-        level: 9,
+        level: 10,
       },
       {
         name: 'Next.js',
-        level: 7,
+        level: 9,
       },
     ],
   },
@@ -144,11 +144,11 @@ export const skills: SkillGroup[] = [
     skills: [
       {
         name: 'Node.js',
-        level: 9,
+        level: 10,
       },
       {
         name: 'Express.js',
-        level: 9,
+        level: 10,
       },
       {
         name: 'Rust',
@@ -169,11 +169,11 @@ export const skills: SkillGroup[] = [
       },
       {
         name: 'Flutter',
-        level: 6,
+        level: 8,
       },
       {
         name: 'Swift',
-        level: 5,
+        level: 7,
       },
     ],
   },
@@ -191,9 +191,9 @@ export const portfolioItems: PortfolioItem[] = [
     image: porfolioImage1,
   },
   {
-    title: 'iCampus backend scripts',
-    description: 'A github repository that contains backend scripts for iCampus edtech web and mobile platform.',
-    url: 'https://github.com/aniagoluchiemelie77/iCampus-backendscripts.git',
+    title: 'iCampus Admin Portal',
+    description: 'A Role Based Acess Control System for iCampus Administrators to provide relevant analysis of what is happening in front end and backend.',
+    url: 'https://icampus-administrators-folder.onrender.com/',
     image: porfolioImage2,
   },
   {
@@ -206,7 +206,7 @@ export const portfolioItems: PortfolioItem[] = [
     title: 'Sample PHP Blog Website',
     description:
       'A dynamic blog website built with PHP and MySQL, allowing users to create, edit, and delete blog posts.',
-    url: 'https://blog.uniquetechcontentwriter.com/',
+    url: 'https://github.com/aniagoluchiemelie77/PHP-Blog.git',
     image: porfolioImage6,
   },
   {
@@ -230,7 +230,7 @@ export const portfolioItems: PortfolioItem[] = [
   {
     title: 'iCampus edTech Platform',
     description: 'A Mobile and Web application for educational institutions.',
-    url: 'https://reactresume.com',
+    url: 'https://icampus-app.onrender.com/home',
     image: porfolioImage10,
   },
 ];
